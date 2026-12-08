@@ -1,6 +1,6 @@
 package me.hsgamer.hscore.bukkit.action;
 
-import io.github.projectunified.minelib.scheduler.entity.EntityScheduler;
+import io.github.projectunified.minelib.spigot.scheduler.entity.EntityScheduler;
 import me.hsgamer.hscore.action.common.Action;
 import me.hsgamer.hscore.common.StringReplacer;
 import me.hsgamer.hscore.task.element.TaskProcess;

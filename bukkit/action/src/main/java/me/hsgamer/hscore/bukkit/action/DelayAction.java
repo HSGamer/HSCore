@@ -1,6 +1,6 @@
 package me.hsgamer.hscore.bukkit.action;
 
-import io.github.projectunified.minelib.scheduler.entity.EntityScheduler;
+import io.github.projectunified.minelib.spigot.scheduler.async.AsyncScheduler;
 import me.hsgamer.hscore.action.common.Action;
 import me.hsgamer.hscore.common.StringReplacer;
 import me.hsgamer.hscore.task.element.TaskProcess;
@@ -46,6 +46,6 @@ public class DelayAction implements Action {
       return;
     }
 
-    EntityScheduler.get(plugin, player).runLater(process::next, process::next, delay);
+    AsyncScheduler.get(plugin).runLater(process::next, delay);
   }
 }
